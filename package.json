@@ -6,7 +6,7 @@
   "license": "MIT",
   "author": "Billgo <hi@billgo.me>",
   "type": "module",
-  "packageManager": "bun@1.4.4",
+  "packageManager": "bun@1.4.5",
   "workspaces": [
     "apps/*",
     "packages/*"
